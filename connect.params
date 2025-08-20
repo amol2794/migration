@@ -1,0 +1,13 @@
+aws_access_key_id=AKIAZEKCPVUWAJNY4ZVP
+aws_secret_access_key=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
+aws_s3_Bucket_name = sqlservertosnowflake
+aws_sqlserver_bucket_prefix = sqlserver_to_s3
+aws_Mysql_bucket_prefix = Mysql_to_s3
+aws_Postsql_bucket_prefix = Postsql_to_s3
+bucket = semi-automation
+snowflake_information_schema = INFORMATION_SCHEMA
+local_file_location = C:/Users/Vikas Sony/Downloads/data_folder/
+region_name = ap-southeast-1
+database=Sql server
+snowflake_stage = sqlserver_to_sf_external_stage
+snowflake_warehouse = BOOLEAN_DEV_WH

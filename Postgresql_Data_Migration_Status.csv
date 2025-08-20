@@ -1,0 +1,3 @@
+Table_name,Postgresql_Row_Count,Snowflake_Row_Count,Difference,aws_s3_filename,start_time,end_time,total_load_time
+dimaccount,99,99,0,dimaccount.csv,2023-03-29 11:13:08.085948,2023-03-29 11:13:10.422847,0.03894831666666666
+dimdate,3652,3652,0,dimdate.csv,2023-03-29 11:13:28.732292,2023-03-29 11:13:30.632254,0.03166603333333333

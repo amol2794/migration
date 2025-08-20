@@ -1,0 +1,4 @@
+sql_server_database: sql_server_data_migration
+sql_server_password: L400p->8j|G`skh+
+sql_server_servername: database-2.c5acjh9wfmjl.ap-south-2.rds.amazonaws.com,1444
+sql_server_user: admin
